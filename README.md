@@ -4,7 +4,9 @@ A VGA display controller written in SystemVerilog for the Digilent Basys 3 board
 
 Built by Clarence Blay, Electrical Engineering, University of Calgary (November 2025).
 
-![Four test patterns captured from simulation](simulated_patterns.png)
+[Four test patterns captured from simulation]
+<img width="1328" height="1088" alt="simulated_patterns" src="https://github.com/user-attachments/assets/336ff387-d3d3-439b-8a71-9b3ac60c8293" />
+
 
 *Frames captured from an Icarus Verilog simulation of `SIMPLE_VGA.sv`. Photos of the hardware output will be added after the next hardware test.*
 
