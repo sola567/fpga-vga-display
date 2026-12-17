@@ -53,10 +53,3 @@ set_property -dict {PACKAGE_PIN J18 IOSTANDARD LVCMOS33} [get_ports {vga_b[3]}]
 #==========================================
 set_property CONFIG_VOLTAGE 3.3 [current_design]
 set_property CFGBVS VCCO [current_design]
-
-#==========================================
-# Timing Constraints
-#==========================================
-# Create derived clock for VGA (25 MHz)
-# The actual clock division happens in the design
-create_generated_clock -name clk_25mhz -source [get_ports clk] -divide_by 4 [get_pins clk_25mhz_reg/Q]
